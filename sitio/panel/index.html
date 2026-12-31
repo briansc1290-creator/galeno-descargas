@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="es-MX">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Licencias de Galeno</title><link rel="icon" href="../img/icono.svg"><link rel="stylesheet" href="../estilo.css"><link rel="stylesheet" href="panel.css"></head>
+<body>
+<header class="an top"><span class="marca"><img src="../img/icono.svg" width="34" height="34" alt="">Licencias</span><button class="bt c s" id="salir" hidden>Salir</button></header>
+<main class="an">
+  <form id="entrada" class="tarj angosta"><h1>Entrar</h1><label>Clave del panel<input type="password" id="clave" autocomplete="current-password" required></label><button class="bt">Entrar</button><p class="err" role="alert"></p></form>
+  <div id="panel" hidden>
+    <form id="nueva" class="tarj"><h2>Cliente nuevo</h2><div class="campos"><label class="ancho">Nombre del cliente o consultorio<input id="cliente" maxlength="80" autocomplete="off" required></label><label>Windows<input id="win" type="number" min="0" max="20" value="1"></label><label>Mac<input id="mac" type="number" min="0" max="20" value="1"></label><button class="bt">Crear licencias</button></div><p>Cada licencia sirve para una computadora.</p><p class="err" role="alert"></p></form>
+    <div class="cabeza"><h2>Clientes</h2><input id="buscar" type="search" placeholder="Buscar cliente o código" aria-label="Buscar cliente o código"></div>
+    <div id="lista" aria-live="polite"></div>
+  </div>
+</main>
+<dialog id="pregunta"><p></p><div class="fila"><button class="bt s" value="si">Sí</button><button class="bt c s" value="no">No</button></div></dialog>
+<script src="jspdf.umd.min.js"></script><script src="panel.js"></script>
+</body></html>

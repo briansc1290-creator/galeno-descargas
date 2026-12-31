@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Galeno"><defs>
+<linearGradient id="bbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1c30"/><stop offset=".55" stop-color="#0b4361"/><stop offset="1" stop-color="#14587f"/></linearGradient>
+<radialGradient id="bb1" cx=".25" cy=".2" r=".6"><stop offset="0" stop-color="#4fa9d6" stop-opacity=".9"/><stop offset="1" stop-color="#4fa9d6" stop-opacity="0"/></radialGradient>
+<radialGradient id="bb2" cx=".85" cy=".85" r=".55"><stop offset="0" stop-color="#9bd6f7" stop-opacity=".75"/><stop offset="1" stop-color="#9bd6f7" stop-opacity="0"/></radialGradient>
+<linearGradient id="btube" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".95"/><stop offset=".35" stop-color="#bfe0ff" stop-opacity=".55"/><stop offset=".7" stop-color="#a9dcff" stop-opacity=".5"/><stop offset="1" stop-color="#ffffff" stop-opacity=".85"/></linearGradient>
+<linearGradient id="btubeL" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f7fae"/><stop offset=".5" stop-color="#0b4361"/><stop offset="1" stop-color="#4fa9d6"/></linearGradient>
+<linearGradient id="bspec" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<radialGradient id="borb" cx=".38" cy=".32" r=".7"><stop offset="0" stop-color="#ffffff"/><stop offset=".25" stop-color="#d8f0ff"/><stop offset=".6" stop-color="#7cc6f2"/><stop offset="1" stop-color="#1f78ad"/></radialGradient>
+<radialGradient id="bhalo"><stop offset="0" stop-color="#8fd4ff" stop-opacity=".85"/><stop offset="1" stop-color="#8fd4ff" stop-opacity="0"/></radialGradient>
+<linearGradient id="bcard" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".38"/><stop offset="1" stop-color="#fff" stop-opacity=".1"/></linearGradient>
+<linearGradient id="brim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".45" stop-color="#fff" stop-opacity=".12"/><stop offset="1" stop-color="#a9dcff" stop-opacity=".8"/></linearGradient>
+<linearGradient id="blightbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f8ff"/><stop offset="1" stop-color="#dce8f0"/></linearGradient>
+<filter id="bsoft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="18"/></filter>
+<filter id="bblur6" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+<filter id="bshadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#0b1c30" flood-opacity=".35"/></filter>
+</defs>
+<clipPath id="bclip"><rect width="512" height="512" rx="118"/></clipPath>
+<g clip-path="url(#bclip)"><rect width="512" height="512" fill="url(#blightbg)"/>
+<circle cx="150" cy="140" r="150" fill="#6db8ea" opacity=".35" filter="url(#bsoft)"/>
+<circle cx="390" cy="400" r="140" fill="#9bd6f7" opacity=".35" filter="url(#bsoft)"/></g>
+<rect x="74" y="74" width="364" height="364" rx="92" fill="#fff" fill-opacity=".45" stroke="#fff" stroke-width="3"/>
+<rect x="74" y="74" width="364" height="182" rx="92" fill="#fff" fill-opacity=".35"/>
+<g transform="translate(91 92) scale(1.48)" filter="url(#bshadow)"><g>
+  <path d="M151.4 48.7A80 80 0 1 0 165.5 155.9" fill="none" stroke="#0b1c30" stroke-opacity=".18" stroke-width="34" stroke-linecap="round" transform="translate(0 6)" filter="url(#bblur6)"/>
+  <path d="M151.4 48.7A80 80 0 1 0 165.5 155.9" fill="none" stroke="url(#btubeL)" stroke-width="30" stroke-linecap="round"/>
+  <path d="M151.4 48.7A80 80 0 1 0 165.5 155.9" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3" stroke-linecap="round" transform="translate(-2.5 -3)"/>
+  <path d="M60 70A62 62 0 0 1 128 46" fill="none" stroke="url(#bspec)" stroke-width="7" stroke-linecap="round"/>
+  <path d="M104 110h44" fill="none" stroke="#14587f" stroke-width="22" stroke-linecap="round"/>
+  <path d="M106 106h36" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="166" cy="110" r="34" fill="url(#bhalo)"/>
+  <circle cx="166" cy="110" r="15" fill="url(#borb)"/>
+  <ellipse cx="162" cy="104" rx="6" ry="3.5" fill="#fff" opacity=".9"/>
+</g></g>
+<rect x="3" y="3" width="506" height="506" rx="115" fill="none" stroke="#fff" stroke-width="5" opacity=".9"/>
+</svg>

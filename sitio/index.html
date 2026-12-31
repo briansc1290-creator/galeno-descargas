@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex"><title>Instala Galeno en Windows o Mac</title>
+<meta name="description" content="Descarga Galeno y sigue los pasos para instalarlo y activar tu licencia.">
+<link rel="icon" href="img/icono.svg"><link rel="stylesheet" href="estilo.css"><link rel="stylesheet" href="pagina.css">
+</head>
+<body>
+<header class="an top"><a class="marca" href="./"><img class="dia" src="img/simbolo-galeno-oscuro.svg" width="34" height="34" alt=""><img class="noche" src="img/simbolo-galeno-claro.svg" width="34" height="34" alt="">Galeno</a><a class="bt c s" href="https://wa.me/522201264208?text=Hola%2C%20necesito%20ayuda%20para%20instalar%20Galeno.">Ayuda por WhatsApp</a></header>
+<main class="an">
+  <section class="hero">
+    <h1>Instala Galeno</h1>
+    <p class="lead">Descárgalo, ábrelo y escribe el código de tu licencia. Toma unos minutos.</p>
+    <div class="elige" role="group" aria-label="Tu computadora"><button type="button" data-so="win" aria-pressed="true">Windows</button><button type="button" data-so="mac" aria-pressed="false">Mac</button></div>
+    <p id="movil" class="nota" hidden>Estás en un celular. Galeno se instala en una computadora: abre ahí este mismo enlace. <button type="button" class="liga" id="compartir">Mandarme el enlace</button></p>
+  </section>
+
+  <section class="tarj baja" data-ver="win">
+    <div class="vid"><video controls preload="none" playsinline poster="img/video-win.webp" src="video-windows.mp4" aria-label="Video: cómo instalar Galeno en Windows"><track kind="captions" srclang="es" label="Español" src="video-windows.vtt"></video></div>
+    <div class="acc"><h2>Galeno para Windows</h2><p>Windows 10 u 11 de 64 bits. Pesa unos 90&nbsp;MB.</p><a class="bt" data-archivo="win">Descargar para Windows</a><small>Versión <span data-v></span></small></div>
+  </section>
+  <section class="tarj baja" data-ver="mac" hidden>
+    <div class="vid"><video controls preload="none" playsinline poster="img/video-mac.webp" src="video-mac.mp4" aria-label="Video: cómo instalar Galeno en Mac"><track kind="captions" srclang="es" label="Español" src="video-mac.vtt"></video></div>
+    <div class="acc"><h2>Galeno para Mac</h2><p>macOS 11 o posterior. Pesa unos 110&nbsp;MB. ¿No sabes cuál es la tuya? Mira el paso 1.</p><a class="bt" data-archivo="macArm">Mac con chip Apple (M1 en adelante)</a><a class="bt c" data-archivo="macIntel">Mac con procesador Intel</a><small>Versión <span data-v></span></small></div>
+  </section>
+
+  <section class="pasos" aria-labelledby="tp"><h2 id="tp">Paso a paso</h2>
+    <ol data-ver="win">
+      <li><div><h3>Descarga el archivo</h3><p>Toca <b>Descargar para Windows</b>. Si el navegador pregunta si quieres conservarlo, elige <b>Conservar</b>. En Edge puede estar en los tres puntos del aviso.</p></div><img src="img/w1.webp" width="960" height="540" loading="lazy" alt="Página de descarga y aviso del navegador con el botón Conservar"></li>
+      <li><div><h3>Ábrelo</h3><p>Está en tu carpeta <b>Descargas</b> con el nombre <b>Galeno-Windows</b>. Dale doble clic.</p></div><img src="img/w2.webp" width="960" height="540" loading="lazy" alt="Carpeta Descargas con el archivo Galeno-Windows seleccionado"></li>
+      <li><div><h3>Permite la instalación</h3><p>Sale un aviso azul: <b>Windows protegió su PC</b>. Toca <b>Más información</b> y luego <b>Ejecutar de todas formas</b>.</p><p class="porque"><b>¿Por qué sale?</b> Galeno todavía no tiene la firma digital de Microsoft. Continúa solo si descargaste el archivo de esta página.</p></div><img src="img/w3.webp" width="960" height="540" loading="lazy" alt="Aviso azul de Windows con el botón Ejecutar de todas formas"></li>
+      <li><div><h3>Espera a que se abra</h3><p>No hace preguntas. Al terminar, Galeno se abre solo y deja su acceso en el escritorio.</p></div><img src="img/w4.webp" width="960" height="540" loading="lazy" alt="Barra de avance de la instalación"></li>
+      <li id="activar"><div><h3>Activa tu licencia</h3><p>Escribe el código para Windows que viene en tu PDF. Empieza con <b>GAL-W</b>. Necesitas internet solo en este paso.</p></div><img src="img/w5.webp" width="960" height="540" loading="lazy" alt="Pantalla Activa Galeno con el código escrito"></li>
+      <li><div><h3>Crea tu cuenta</h3><p>Será la del administrador del consultorio. Galeno te dará un <b>código de recuperación</b>: cópialo en papel. Es lo único que te deja entrar si olvidas tu contraseña.</p></div><img src="img/w6.webp" width="960" height="540" loading="lazy" alt="Pantalla con el código de recuperación"></li>
+    </ol>
+    <ol data-ver="mac" hidden>
+      <li><div><h3>Revisa qué Mac tienes</h3><p>Abre el menú de la manzana y elige <b>Acerca de esta Mac</b>. Si dice <b>Chip Apple</b>, usa el primer botón. Si dice <b>Procesador Intel</b>, usa el segundo.</p></div><img src="img/m1.webp" width="960" height="540" loading="lazy" alt="Ventana Acerca de esta Mac con el renglón Chip resaltado"></li>
+      <li><div><h3>Descarga el archivo</h3><p>Toca el botón de tu Mac, aquí arriba. Se guarda en <b>Descargas</b>.</p></div><img src="img/m2.webp" width="960" height="540" loading="lazy" alt="Página de descarga con el archivo descargado"></li>
+      <li><div><h3>Muévelo a Aplicaciones</h3><p>Dale doble clic al archivo. Aparece <b>Galeno</b>: arrástralo a la carpeta <b>Aplicaciones</b>.</p></div><img src="img/m3.webp" width="960" height="540" loading="lazy" alt="Galeno arrastrado a la carpeta Aplicaciones"></li>
+      <li><div><h3>Ábrelo una vez</h3><p>Sale un aviso de que Apple no pudo verificarlo. Toca <b>Listo</b>. No toques “Mover a la Papelera”.</p><p class="porque"><b>¿Por qué sale?</b> Galeno todavía no está verificado por Apple. Continúa solo si lo descargaste de esta página.</p></div><img src="img/m4.webp" width="960" height="540" loading="lazy" alt="Aviso de la Mac con el botón Listo resaltado"></li>
+      <li><div><h3>Dale permiso</h3><p>Abre <b>Configuración del Sistema → Privacidad y seguridad</b> y baja hasta <b>Seguridad</b>. Toca <b>Abrir de todos modos</b> (en algunas Mac dice “Abrir igualmente”), confirma y escribe la contraseña de tu Mac.</p><p class="porque">El botón aparece durante una hora después de intentar abrirlo. Si no lo ves, abre Galeno otra vez.</p></div><img src="img/m5.webp" width="960" height="540" loading="lazy" alt="Configuración del Sistema con el botón Abrir de todos modos"></li>
+      <li><div><h3>Activa tu licencia</h3><p>Escribe el código para Mac que viene en tu PDF. Empieza con <b>GAL-M</b>. Necesitas internet solo en este paso.</p></div><img src="img/m6.webp" width="960" height="540" loading="lazy" alt="Pantalla Activa Galeno con el código escrito"></li>
+      <li><div><h3>Crea tu cuenta</h3><p>Será la del administrador del consultorio. Galeno te dará un <b>código de recuperación</b>: cópialo en papel. Es lo único que te deja entrar si olvidas tu contraseña.</p></div><img src="img/m7.webp" width="960" height="540" loading="lazy" alt="Pantalla con el código de recuperación"></li>
+    </ol>
+    <p class="nota2">Las ventanas de Windows, de la Mac y del navegador son ilustraciones. En tu computadora pueden verse un poco distintas.</p>
+  </section>
+
+  <section class="dudas"><h2>Dudas sobre tu licencia</h2>
+    <details><summary>¿Dónde está mi código?</summary><p>En el PDF de tu licencia, que te mandamos aparte. No está en esta página. Hay uno para cada computadora.</p></details>
+    <details><summary>¿Puedo usar el mismo código en dos computadoras?</summary><p>No. Cada código activa una. Si necesitas otra, escríbenos.</p></details>
+    <details><summary>Cambié de computadora o la formateé</summary><p>Escríbenos por WhatsApp con tu código. Lo liberamos y lo activas en la nueva. Tus pacientes se recuperan desde tu respaldo, así que haz uno seguido.</p></details>
+    <details><summary>¿Qué información se envía al activar?</summary><p>El código, si es Windows o Mac, y una clave anónima de la computadora. Nunca se envían pacientes, usuarios ni expedientes. Después, Galeno trabaja sin internet.</p></details>
+    <details><summary>¿Cómo actualizo Galeno?</summary><p>Descarga un respaldo, cierra Galeno e instala la versión nueva encima. Tus datos y tu licencia se conservan.</p></details>
+  </section>
+  <section class="tarj fin"><div><h2>¿Ya quedó?</h2><p>El manual te enseña lo demás: pacientes, consultas, recetas y respaldos.</p></div><div class="fila"><a class="bt" href="Galeno-Manual.pdf" target="_blank" rel="noopener">Abrir el manual</a><a class="bt c" href="https://wa.me/522201264208?text=Hola%2C%20necesito%20ayuda%20para%20instalar%20Galeno.">WhatsApp 220 126 4208</a></div></section>
+</main>
+<footer class="an">Galeno · Inteligencia clínica, privada por diseño.<br>Creado por Brian Sánchez Cruz · © 2026 Todos los derechos reservados.</footer>
+<script src="config.js"></script><script src="pagina.js"></script>
+</body></html>
